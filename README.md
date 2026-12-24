@@ -52,13 +52,14 @@ local-first tools / media workflow / practical packaging
 ## 活動状況
 
 <!-- ACTIVITY:START -->
-- 公開中の表示対象リポジトリ: **3**
+- 公開中の表示対象リポジトリ: **4**
 - 主な言語: **Python、HTML**
-- 最終更新: 2026-12-23 00:26 UTC
+- 最終更新: 2026-12-24 00:16 UTC
 
 | リポジトリ | 内容 | 最終更新 |
 | --- | --- | --- |
-| [kobutachan-allaganeye](https://github.com/Idios/kobutachan-allaganeye) | FF14 フロントラインの長時間録画動画を、試合ごとに自動分割するツール。 | 2026-12-22 |
+| [allaganeye-stats](https://github.com/Idios/allaganeye-stats) | FF14フロントラインの戦績をOCR読み取りするツール | 2026-12-23 |
+| [kobutachan-allaganeye](https://github.com/Idios/kobutachan-allaganeye) | FF14 フロントラインの長時間録画動画を、試合ごとに自動分割するツール。 | 2026-12-23 |
 | [ff14-fl-reference](https://github.com/Idios/ff14-fl-reference) | ff14 Frontline References | 2026-12-22 |
 | [kobutachan-ffxiv-research](https://github.com/Idios/kobutachan-ffxiv-research) | FFXIVに関する各種調査レポートおよびその調査スキル・ツール | 2026-12-21 |
 <!-- ACTIVITY:END -->
