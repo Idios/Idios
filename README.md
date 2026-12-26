@@ -19,29 +19,14 @@ local-first tools / media workflow / practical packaging
 
 ## 現在のフォーカス
 
-**ALLAGAN EYE v0.4.0** のリリース準備中（KO / ASSIST 検出 → スコア順ハイライト → クリップ切り抜き）。最新リリースは v0.3.2 です。
+FF14 フロントライン関連のツール・情報サイトを [allaganeye.cc](https://allaganeye.cc/) に集約しつつ、データ分析や日常作業を効率化するツール・エージェントスキルを整備している。
 
 ## 作っているもの
 
-### ALLAGAN EYE — FF14 フロントライン録画の整理ツール
-- 2〜4 時間の録画から試合の切れ目を自動検知し、無劣化 MP4 に分割
-- v0.4.0 では KO / ASSIST インジケータ検出 → スコア順ハイライト → クリップ切り抜きを開発中
-- Windows 向け GUI（Tauri）+ CLI、Python / FFmpeg 同梱の Portable ZIP
+### FF14 フロントライン関連コンテンツ（allaganeye.cc）
+- 録画分割・早見表・統計などの FF14 フロントライン向けツール・情報サイトをまとめた 7 言語対応ポータル
 
-[公開ページ](https://idios.github.io/kobutachan-allaganeye) ·
-[GitHub](https://github.com/Idios/kobutachan-allaganeye) ·
-[最新リリース](https://github.com/Idios/kobutachan-allaganeye/releases/latest)
-
-### FF14 フロントライン早見表
-- フロントラインのルール・ジョブ補正・出典を 1 画面にまとめた非公式早見表
-- 日本語・英語・ドイツ語・フランス語・韓国語・簡体字・繁体字に対応
-
-[早見表を開く](https://idios.github.io/kobutachan-ffxiv-research/frontline/)
-
-### FL統計
-- フロントラインの戦績統計サイト
-
-[FL統計を開く](https://ff14-fl-stats-web.idios.workers.dev)
+[allaganeye.cc を開く](https://allaganeye.cc/)
 
 ### FFXIV リサーチ
 - FFXIV の事業・人口の 3 年予測などの調査レポート
@@ -64,3 +49,11 @@ local-first tools / media workflow / practical packaging
 | [ff14-fl-reference](https://github.com/Idios/ff14-fl-reference) | ff14 Frontline References | 2026-12-22 |
 | [kobutachan-ffxiv-research](https://github.com/Idios/kobutachan-ffxiv-research) | FFXIVに関する各種調査レポートおよびその調査スキル・ツール | 2026-12-21 |
 <!-- ACTIVITY:END -->
+
+## コントリビューション
+
+### WinRust — Rust 製 Windows シェル代替
+- `rtaskmgr-win32` の UI スレッドロック回避など、Windows 向けタスクマネージャー周りの改善でコントリビュート
+
+[HuhDept/WinRust](https://github.com/HuhDept/WinRust) ·
+[Fork](https://github.com/Idios/WinRust)
