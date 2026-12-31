@@ -38,14 +38,14 @@ FF14 フロントライン関連のツール・情報サイトを [allaganeye.cc
 
 <!-- ACTIVITY:START -->
 - 公開中の表示対象リポジトリ: **5**
-- 主な言語: **Python、HTML、Rust**
-- 最終更新: 2026-12-30 01:18 UTC
+- 主な言語: **Python、Rust、HTML**
+- 最終更新: 2026-12-31 01:00 UTC
 
 | リポジトリ | 内容 | 最終更新 |
 | --- | --- | --- |
+| [allaganeye-stats](https://github.com/Idios/allaganeye-stats) | FF14フロントラインの戦績をOCR読み取りするツール | 2026-12-30 |
 | [kobutachan-allaganeye](https://github.com/Idios/kobutachan-allaganeye) | FF14 フロントラインの長時間録画動画を、試合ごとに自動分割するツール。 | 2026-12-30 |
 | [ff14-fl-reference](https://github.com/Idios/ff14-fl-reference) | ff14 Frontline References | 2026-12-29 |
-| [allaganeye-stats](https://github.com/Idios/allaganeye-stats) | FF14フロントラインの戦績をOCR読み取りするツール | 2026-12-27 |
 | [Skills](https://github.com/Idios/Skills) | Reusable AI agent skills | 2026-12-27 |
 | [kobutachan-ffxiv-research](https://github.com/Idios/kobutachan-ffxiv-research) | FFXIVに関する各種調査レポートおよびその調査スキル・ツール | 2026-12-21 |
 <!-- ACTIVITY:END -->
